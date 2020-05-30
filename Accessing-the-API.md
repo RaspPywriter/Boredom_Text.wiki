@@ -1,9 +1,6 @@
-# method to find activities, call this when user wants to search for a type of activity
-def find_activity_types(activity):
-    url = "https://www.boredapi.com/api/activity?type="
+### Building the request API link
+In order to call the API, which does not require an API key, you need to build the link based on how you want to search. There are two options: search by number of participants and by activities. 
+### Type of Activites
+url = "https://www.boredapi.com/api/activity?type="
     # formatting to set up the url so you can add the link and variable
     new_url = "{}{}".format(url, activity)
-    # making a get request to the url send url to print_output
-    values = print_output(new_url)
-    # values is a tuple
-    # print(type(values))
