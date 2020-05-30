@@ -1,2 +1,5 @@
-Welcome to the Boredom_Text wiki!
+This wiki goes through the elements of my boredom text program.
 
+1. [[User Input|User-Input]]
+
+2. [[Python Dictionaries|Python-Dictionaries]]
