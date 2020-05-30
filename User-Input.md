@@ -1,9 +1,11 @@
 This program relies on user input to decide what to search on the API. The user is also able to choose again 
 
 ### def type_of_act(): 
-This is where the user types a number to choose the type of activity. This method also uses the check_num() method to check that the number is in the right range. 
+This is where the user types a number to choose the type of activity. This method also uses the check_num() method to check that the number is in the right range: check_num(int(types)). By using int(types) it is forcing the value to be an int type, Python's input method treats it as a string. 
 
-That number is then fed into a dictionary called types_dic and it pulls the value. 
+If the number is not in the right range (or not an integer) a -1 is returned. 
+
+That number is then fed into a dictionary called types_dic and it pulls the value then that it put into the API.  
 
 
 
@@ -16,13 +18,7 @@ That number is then fed into a dictionary called types_dic and it pulls the valu
         exit()
 
 
-# this is used to check numbers entered by the users are between 1 and 9 (needs to be 10 since it includes 9)
-def check_num(number):
-    if number in range(1, 10):
-        return number
-    else:
-        print("This entry is not valid")
-        return -1
+
 
 # method to find activities, call this when user wants to search for a type of activity
 def find_activity_types(activity):
