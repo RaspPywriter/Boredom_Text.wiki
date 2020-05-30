@@ -4,8 +4,9 @@ Jinja is a templating language that is used with flask.
 
 There are variables in Jinja that are evaluated in HTML. The variables are inside {%...%}.
 
-### Base Page
-One aspect of Jinja, is that you create a base.html page that is used as the background for all the pages. 
+### Parent Page
+One aspect of Jinja, is that you create a parent html page that is used as the background for all the pages. Usually it is named base.html, but it doesn't have to be named that. However, when using it to extend other pages, you to include the following line at the top of the html page:
+{% extends base.html %} --> if you want to extend base to home.html, this is the first line of home.html.
 
 #### To create a header:
 {% block header %}
