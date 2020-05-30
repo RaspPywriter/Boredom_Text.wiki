@@ -1,21 +1,13 @@
-There is one file with several methods:
+This program relies on user input to decide what to search on the API. The user is also able to choose again 
+
+### def type_of_act(): 
+This is where the user types a number to choose the type of activity. This method also uses the check_num() method to check that the number is in the right range. 
+
+That number is then fed into a dictionary called types_dic and it pulls the value. 
 
 
 
-
-# users enter the corresponding number of the activity type they want to try
-def type_of_act():
-    types = input("Type the number only for each of the following choices "'\n'
-                  "you can only choose one "'\n'
-                  "1: charity, 2: relaxtion, 3: education, 4: recreational"'\n'
-                  "5: music, 6: social, 7: cooking, 8: busywork, 9: diy "'\n')
-
-    # run the number returned through check_num to be sure it's valid, if it's not go to the api
-    check = check_num(int(types))
-    if check != -1:
-        # this matches the integer to the dictionary - this does not stop someone from putting in the
-        # wrong number...so then they would get the wrong answer
-        print(check)
+   
         answer = types_dic[check]
 
         # this is taking the value from the dictionary and searching it in the api
