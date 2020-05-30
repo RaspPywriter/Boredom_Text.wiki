@@ -1,0 +1,1 @@
+For both the random activity generator and the choosing the type of activity, I used a dictionary for the value to come in from the user (or the random integer 
