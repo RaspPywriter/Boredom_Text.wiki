@@ -1,4 +1,3 @@
-Hello World Program 
 This is all in one file, call it app.py. 
 
 ### Start by importing flask
@@ -8,7 +7,7 @@ from flask import Flask
 app = Flask(__name__)
 
 ### Creates a simple route
-##### route method will let you go to another page
+##### route method takes you to a page where the message: Hello World 
 @app.route('/')
 def hello():
     return 'Hello, World!'
