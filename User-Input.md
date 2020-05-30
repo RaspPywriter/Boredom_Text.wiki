@@ -1,34 +1,19 @@
 This program relies on user input to decide what to search on the API. The user is also able to choose again 
 
-### def type_of_act(): 
-This is where the user types a number to choose the type of activity. This method also uses the check_num() method to check that the number is in the right range: check_num(int(types)). By using int(types) it is forcing the value to be an int type, Python's input method treats it as a string. 
+### Integer input 
+The user types a number to choose the type of activity they would like to get back. This method also uses the check_num() method to check that the number is in the right range: check_num(int(types)). By using int(types) it is forcing the value to be an int type, Python's input method treats it as a string. 
 
 If the number is not in the right range (or not an integer) a -1 is returned. 
 
 That number is then fed into a dictionary called types_dic and it pulls the value then that it put into the API.  
 
-
-
-   
-        answer = types_dic[check]
-
-        # this is taking the value from the dictionary and searching it in the api
-        find_activity_types(answer)
-    else:
-        exit()
+### String input
+The user can type y or n to go through the program. After getting back the first result, the user can go through again and get another activity.
 
 
 
 
-# method to find activities, call this when user wants to search for a type of activity
-def find_activity_types(activity):
-    url = "https://www.boredapi.com/api/activity?type="
-    # formatting to set up the url so you can add the link and variable
-    new_url = "{}{}".format(url, activity)
-    # making a get request to the url send url to print_output
-    values = print_output(new_url)
-    # values is a tuple
-    # print(type(values))
+
 
     print('One activity to try is ' + values)
 
